@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; }
+body { margin: 0; font: 17px/1.6 system-ui, sans-serif; background: light-dark(#f3f1f6, #0b0a10); color: light-dark(#15121d, #eeeaf5); }
+main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { line-height: 1.2; }
+h2 { margin-top: 2rem; }
+a { color: inherit; overflow-wrap: anywhere; }
